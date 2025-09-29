@@ -1,0 +1,5 @@
+Flask
+rembg
+Pillow
+Flask-Cors
+gunicorn
